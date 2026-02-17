@@ -1,0 +1,8 @@
+package com.vaibhavpal.car_rental_service.exceptions;
+
+public class ConflictException extends RuntimeException {
+
+    public ConflictException(String message) {
+        super(message);
+    }
+}
